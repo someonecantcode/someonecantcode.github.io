@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://someonecantcode.github.io/sitemap.xml
